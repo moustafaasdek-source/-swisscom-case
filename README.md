@@ -1,1 +1,1 @@
-# -swisscom-case
+# swisscom-case
